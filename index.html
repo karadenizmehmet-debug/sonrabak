@@ -173,12 +173,35 @@ main{padding:6px 18px 110px}
 .sheet h3{font-size:22px;letter-spacing:-.4px}
 .opt{border-radius:14px;padding:13px 12px;font-weight:500;font-size:16px}
 body.dark .crow2{filter:saturate(1.05)}
+.ik{width:1.15em;height:1.15em;flex:none;vertical-align:-.22em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.ik.dolu{fill:currentColor}
+.ib{min-width:40px;min-height:38px;color:var(--muted)}.ib .ik{width:20px;height:20px}.ib.on{color:var(--acc)}.f .ik{display:block;width:16px;height:16px}.crow2 .e .ik{color:#1d1d1f}.empty .big .ik{width:44px;height:44px;stroke-width:1.5}
 #btnMore{width:46px;height:42px;padding:0}
 </style>
 </head>
 <body>
+<!-- Arayüz ikonları; kategori emojileri kullanıcının seçimi olduğu için kalır -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zeka" viewBox="0 0 24 24"><path d="M11 4l1.7 4.8L17.5 10.5l-4.8 1.7L11 17l-1.7-4.8L4.5 10.5l4.8-1.7z"/><path d="M18.5 15v5M16 17.5h5"/></symbol>
+  <symbol id="i-telefon" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-bulut" viewBox="0 0 24 24"><path d="M7 18.5a4.2 4.2 0 0 1-.4-8.4 5.6 5.6 0 0 1 10.8 1A3.8 3.8 0 0 1 17 18.5z"/></symbol>
+  <symbol id="i-saat" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-uyari" viewBox="0 0 24 24"><path d="M12 4l9 15.5H3z"/><path d="M12 10v4M12 16.8v.1"/></symbol>
+  <symbol id="i-yildiz" viewBox="0 0 24 24"><path d="M12 4l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.6-5 2.6.9-5.6-4-3.9 5.6-.8z"/></symbol>
+  <symbol id="i-kitaplar" viewBox="0 0 24 24"><path d="M5 4h4v16H5zM9 4h4v16H9zM14.5 5l3.6-.9 3 15-3.6.9z"/></symbol>
+  <symbol id="i-ev" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5z"/><path d="M9.5 21v-6h5v6"/></symbol>
+  <symbol id="i-kalem" viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+  <symbol id="i-ara" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+  <symbol id="i-kutu" viewBox="0 0 24 24"><path d="M4 13l2.5-8h11L20 13v6H4z"/><path d="M4 13h4.5l1.5 2.5h4l1.5-2.5H20"/></symbol>
+  <symbol id="i-temizle" viewBox="0 0 24 24"><path d="M4 7h10M4 12h7M4 17h5M15 12l5 5M20 12l-5 5"/></symbol>
+  <symbol id="i-tamam" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-geri" viewBox="0 0 24 24"><path d="M9 14l-5-5 5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
+  <symbol id="i-baglanti" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.300l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.700l1-1"/></symbol>
+  <symbol id="i-sil" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12.500A1.5 1.5 0 0 0 8.5 21h7a1.5 1.5 0 0 0 1.5-1.500L18 7M9 7V4.500A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.500V7"/></symbol>
+  <symbol id="i-klasor" viewBox="0 0 24 24"><path d="M3.5 7a2 2 0 0 1 2-2h4l2 2.500h7a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-dunya" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.500c5 5.5 5 11.5 0 17M12 3.500c-5 5.5-5 11.5 0 17"/></symbol>
+</svg>
 <header>
-  <div class="logo">Sonra Bak<span class="dot">.</span><span class="ver">v1.7</span></div>
+  <div class="logo">Sonra Bak<span class="dot">.</span><span class="ver">v1.7.1</span></div>
   <button class="hbtn" id="btnCats" title="Kategorileri düzenle">🗂️</button>
   <button class="hbtn" id="btnTheme" title="Gece / gündüz">🌙</button>
   <button class="hbtn" id="btnShare" title="Paylaş">📤</button>
@@ -197,8 +220,8 @@ body.dark .crow2{filter:saturate(1.05)}
       <button class="btn pri" id="btnSave">Kaydet</button>
     </div>
     <div class="row" style="margin-top:8px;justify-content:space-between">
-      <button class="tg lnk" id="aiWrap" style="color:var(--muted)">🤖 Akıllı kategori: <b id="aiState">Kapalı</b> · <span style="color:var(--acc)">Ayarla</span></button>
-      <span class="badge" id="syncBadge">⏳ Bağlanıyor…</span>
+      <button class="tg lnk" id="aiWrap" style="color:var(--muted)"><svg class="ik" aria-hidden="true"><use href="#i-zeka"/></svg> Akıllı kategori: <b id="aiState">Kapalı</b> · <span style="color:var(--acc)">Ayarla</span></button>
+      <span class="badge" id="syncBadge"><svg class="ik" aria-hidden="true"><use href="#i-saat"/></svg> Bağlanıyor…</span>
     </div>
   </section>
 
@@ -212,7 +235,7 @@ body.dark .crow2{filter:saturate(1.05)}
       <select class="f" id="srcSel" style="display:none;border:0"></select>
       <button class="f on" data-f="all">Tümü</button>
       <button class="f" data-f="unread">Bakılmadı</button>
-      <button class="f" data-f="fav">⭐</button>
+      <button class="f" data-f="fav" title="Yıldızlılar" aria-label="Yıldızlılar"><svg class="ik" aria-hidden="true"><use href="#i-yildiz"/></svg></button>
     </div>
   </div>
   <div class="list" id="list"></div>
@@ -231,7 +254,8 @@ body.dark .crow2{filter:saturate(1.05)}
 
 <script>
 (() => {
-const VERSION = "1.7";
+const VERSION = "1.7.1";
+function ik(ad, sinif = "") { return `<svg class="ik ${sinif}" aria-hidden="true"><use href="#i-${ad}"/></svg>`; }
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const uid8 = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
@@ -273,7 +297,7 @@ const PLATFORMS = [
   {k:"reddit",   re:/reddit\.com/i,              label:"Reddit",    ic:"●", bg:"#ff4500", cat:null},
   {k:"pinterest",re:/(pinterest\.|pin\.it)/i,    label:"Pinterest", ic:"P", bg:"#e60023", cat:"ilham"},
   {k:"spotify",  re:/spotify\.com/i,             label:"Spotify",   ic:"♫", bg:"#1db954", cat:null},
-  {k:"web",      re:/^https?:\/\//i,             label:"Web",       ic:"🌐", bg:"#5b6b7c", cat:null},
+  {k:"web",      re:/^https?:\/\//i,             label:"Web",       ic:ik("dunya"), bg:"#5b6b7c", cat:null},
   {k:"text",     re:/.*/,                        label:"Not",       ic:"✎", bg:"#a07a3a", cat:null}
 ];
 const platformOf = url => PLATFORMS.find(p => p.re.test(url || "")) || PLATFORMS[PLATFORMS.length - 1];
@@ -441,7 +465,7 @@ async function saveCats() {
   render();
 }
 
-function setBadge(txt) { $("#syncBadge").textContent = txt; }
+function setBadge(ad, txt) { $("#syncBadge").innerHTML = ik(ad) + " " + esc(txt); }
 
 // v1.2: eski kayıtlı kategorilere yeni varsayılan alt kategorileri bir kez ekle
 function upgradeCats(list) {
@@ -461,7 +485,7 @@ function loadLocal() {
   const c = LS.get("cats", null);
   if (c && c.length) { S.cats = upgradeCats(c.map(x => ({ ...x }))); LS.set("cats", S.cats); }
   else LS.set("seed12", true);
-  setBadge("📱 Bu cihazda saklanıyor");
+  setBadge("telefon", "Bu cihazda saklanıyor");
   render();
 }
 
@@ -476,17 +500,17 @@ async function initCloud() {
     itemsCol = db.doc("data/users/" + uidv + "/meta").collection("items");
     catsDoc = db.doc("data/users/" + uidv + "/cats");
     S.mode = "cloud";
-    setBadge("⏳ Yükleniyor…");
-    const timer = setTimeout(() => setBadge("⚠️ Bağlantı yavaş, bekleniyor…"), 10000);
+    setBadge("saat", "Yükleniyor…");
+    const timer = setTimeout(() => setBadge("uyari", "Bağlantı yavaş, bekleniyor…"), 10000);
     catsDoc.onSnapshot(snap => {
       if (snap.exists) { const l = snap.data().list; if (Array.isArray(l) && l.length) S.cats = fixCats(l.map(c => ({...c}))); }
       render();
     }, () => {});
     itemsCol.onSnapshot(snap => {
-      if (!snap.metadata.fromCache) { clearTimeout(timer); setBadge("☁️ Hesabında saklanıyor"); }
+      if (!snap.metadata.fromCache) { clearTimeout(timer); setBadge("bulut", "Hesabında saklanıyor"); }
       S.items = snap.docs.map(d => d.data()).filter(Boolean).sort((a, b) => (b.created || 0) - (a.created || 0));
       render();
-    }, () => { clearTimeout(timer); setBadge("⚠️ Bulut erişimi yok"); });
+    }, () => { clearTimeout(timer); setBadge("uyari", "Bulut erişimi yok"); });
   } catch { loadLocal(); }
 }
 
@@ -513,7 +537,7 @@ async function initSample() {
 }
 
 $("#aiWrap").onclick = () => {
-  openSheet(`<h3>🤖 Akıllı kategori</h3>
+  openSheet(`<h3>${ik("zeka")} Akıllı kategori</h3>
     <p style="margin:-4px 0 10px;color:var(--muted);font-size:13px">Kaydederken yapay zekâ içeriğe bakıp en uygun kategoriyi ve alt kategoriyi seçer; uygun olan yoksa yenisini açar ve başlığı düzeltir. Kapalıyken anahtar kelimeler kullanılır.</p>
     <div style="display:flex;flex-direction:column;gap:8px">
       <select class="field" id="aP">
@@ -530,7 +554,7 @@ $("#aiWrap").onclick = () => {
       <div id="aRes" style="font-size:13px"></div>
       ${lastAiError ? `<div style="font-size:12.5px;color:var(--acc)">Son hata: ${esc(lastAiError.slice(0, 160))}</div>` : ""}
       ${(() => { const n = S.items.filter(needsAI).length;
-        return n ? `<button class="btn sm" id="aFix">✨ ${n} kaydı yapay zekâyla düzenle (Türkçe başlık, özet, etiket, kategori)</button>` : ""; })()}
+        return n ? `<button class="btn sm" id="aFix">${ik("zeka")} ${n} kaydı yapay zekâyla düzenle (Türkçe başlık, özet, etiket, kategori)</button>` : ""; })()}
       <div class="row" style="justify-content:flex-end">
         <button class="btn" id="aT">Dene</button><button class="btn pri" id="aS">Kaydet</button>
       </div>
@@ -826,7 +850,7 @@ async function enrichInBackground(orig, opts) {
   for (const k of Object.keys(merged)) if (merged[k] === undefined) delete merged[k];
   try { await saveItem(merged); } catch { return; }
   const c = catById(merged.cat);
-  const warn = hasAI() && !res.aiOk ? " · ⚠️ yapay zekâ: " + (lastAiError || "cevap yok").slice(0, 40) : "";
+  const warn = hasAI() && !res.aiOk ? " · yapay zekâ: " + (lastAiError || "cevap yok").slice(0, 40) : "";
   toast(`${c.emoji} ${pathName(merged.cat)}${res.catMsg}${warn}`);
 }
 
@@ -937,7 +961,7 @@ function fmtDate(ts) {
 
 function catOptions(selected, { auto = false, none = false, exclude = null } = {}) {
   const ex = exclude ? descendantIds(exclude) : new Set();
-  return (auto ? `<option value="__auto">🤖 Otomatik kategori</option>` : "") +
+  return (auto ? `<option value="__auto">Otomatik kategori</option>` : "") +
     (none ? `<option value="">— Üst kategori yok (ana kategori)</option>` : "") +
     treeOrder().filter(({ c }) => !ex.has(c.id)).map(({ c, depth }) =>
       `<option value="${esc(c.id)}" ${c.id === selected ? "selected" : ""}>${"    ".repeat(depth)}${depth ? "└ " : ""}${esc(c.emoji)} ${esc(c.name)}</option>`).join("");
@@ -973,24 +997,24 @@ function render() {
     if (S.sel === "home") {
       nav = `<div class="sec"><h2>Kategoriler</h2><button class="lnk" data-newcat="">＋ Yeni</button></div>
         <div class="clist">${childrenOf(null).map(catRow).join("")}
-        <button class="crow2" data-go="all"><span class="e">📚</span><span class="n"><b>Tüm kayıtlar</b></span><span class="cnt">${S.items.length}</span><span class="ch">›</span></button></div>
+        <button class="crow2" data-go="all"><span class="e">${ik("kitaplar")}</span><span class="n"><b>Tüm kayıtlar</b></span><span class="cnt">${S.items.length}</span><span class="ch">›</span></button></div>
         ${(() => { const rows = srcCounts(S.items); if (!rows.length) return "";
           return `<div class="sec"><h2>Kaynaklar</h2></div><div class="clist">${rows.map(([k, n]) => { const p = pByKey(k);
             const doms = k === "web" ? [...new Set(S.items.filter(i => i.platform === "web").map(i => domainOf(i.url)))].slice(0, 3).join(", ") : "";
             return `<button class="crow2" data-go="src:${k}"><span class="pf sm" style="background:${p.bg}">${p.ic}</span><span class="n"><b>${esc(p.k === "web" ? "Web siteleri" : p.k === "text" ? "Notlar" : p.label)}</b>${doms ? `<small>${esc(doms)}</small>` : ""}</span><span class="cnt">${n}</span><span class="ch">›</span></button>`; }).join("")}</div>`; })()}`;
     } else if (isSrc) {
       const p = pByKey(srcKey);
-      nav = `<div class="crumb"><button data-go="home">🏠 Ana sayfa</button></div>
+      nav = `<div class="crumb"><button data-go="home">${ik("ev")} Ana sayfa</button></div>
         <div class="chead"><span class="pf" style="background:${p.bg}">${p.ic}</span><h1>${esc(p.k === "web" ? "Web siteleri" : p.k === "text" ? "Notlar" : p.label)}</h1></div>`;
     } else if (S.sel !== "all") {
       const c = catById(S.sel), anc = ancestors(S.sel), subs = childrenOf(S.sel);
-      nav = `<div class="crumb"><button data-go="home">🏠 Ana sayfa</button>${anc.slice(0, -1).map(a => `<span>›</span><button data-go="${esc(a.id)}">${esc(a.name)}</button>`).join("")}</div>
+      nav = `<div class="crumb"><button data-go="home">${ik("ev")} Ana sayfa</button>${anc.slice(0, -1).map(a => `<span>›</span><button data-go="${esc(a.id)}">${esc(a.name)}</button>`).join("")}</div>
         <div class="chead"><span class="e">${esc(c.emoji)}</span><h1>${esc(c.name)}</h1>
-          <button class="btn sm" data-editcat="${esc(c.id)}">✏️</button></div>
+          <button class="btn sm" data-editcat="${esc(c.id)}" title="Kategoriyi düzenle" aria-label="Kategoriyi düzenle">${ik("kalem")}</button></div>
         <div class="sec"><h2>Alt kategoriler</h2><button class="lnk" data-newcat="${esc(c.id)}">＋ Alt kategori</button></div>
         ${subs.length ? `<div class="clist">${subs.map(catRow).join("")}</div>` : `<p style="color:var(--muted);font-size:13px;margin:0 2px 16px">Alt kategori yok.</p>`}`;
     } else {
-      nav = `<div class="crumb"><button data-go="home">🏠 Ana sayfa</button></div>`;
+      nav = `<div class="crumb"><button data-go="home">${ik("ev")} Ana sayfa</button></div>`;
     }
   }
   $("#nav").innerHTML = nav;
@@ -1022,12 +1046,12 @@ function render() {
     : "Kayıtlar (" + arr.length + ")";
 
   $("#list").innerHTML = arr.length ? arr.map(itemHTML).join("") :
-    `<div class="empty"><div class="big">${S.items.length ? "🔎" : "📥"}</div>${
+    `<div class="empty"><div class="big">${ik(S.items.length ? "ara" : "kutu")}</div>${
       S.items.length ? "Burada kayıt yok." : "Henüz kayıt yok.<br>Instagram, YouTube ya da bir sitede <b>Paylaş</b>'a bas,<br>listeden <b>Sonra Bak</b>'ı seç ya da linki kopyalayıp yukarıya yapıştır."}</div>`;
 
   const dupN = dupGroups().reduce((n, g) => n + g.length - 1, 0);
   $("#btnDedup").style.display = dupN ? "" : "none";
-  $("#btnDedup").textContent = "🧹 " + dupN + " tekrar eden kaydı temizle";
+  $("#btnDedup").innerHTML = ik("temizle") + " " + dupN + " tekrar eden kaydı temizle";
   const unread = S.items.filter(i => !i.read).length;
   $("#stat").textContent = S.items.length ? `${S.items.length} kayıt · ${unread} bakılmadı · ${S.cats.length} kategori` : "";
 }
@@ -1045,7 +1069,7 @@ function itemHTML(i) {
       ${i.pending && Date.now() - i.created < 120000 ? `<div class="tur"><span class="spin" style="width:10px;height:10px;border-width:1.5px"></span> düzenleniyor…</div>` : i.tur ? `<div class="tur">${esc(i.tur)}</div>` : ""}
       ${titleEl}
       <div class="meta">
-        <button class="chipb" data-act="cat">${esc(c.emoji)} ${esc(pathName(i.cat))}${i.auto ? " 🤖" : ""}</button>
+        <button class="chipb" data-act="cat">${esc(c.emoji)} ${esc(pathName(i.cat))}${i.auto ? " " + ik("zeka") : ""}</button>
         <span>${esc(safeUrl ? domainOf(safeUrl) : p.label)}</span><span>·</span><span>${fmtDate(i.created)}</span>
       </div>
       ${(() => { const txt = i.ozet || i.desc || ""; if (!txt) return "";
@@ -1055,11 +1079,11 @@ function itemHTML(i) {
         return `<div class="tags">${show.map(t => `<button class="tag" data-tag="${esc(t)}">#${esc(t)}</button>`).join("")}${!open && i.tags.length > 5 ? `<button class="tag more" data-more="${esc(i.id)}">+${i.tags.length - 5}</button>` : ""}</div>`; })() : ""}
       ${i.note ? `<div class="note">${esc(i.note)}</div>` : ""}
       <div class="acts">
-        <button class="ib" data-act="read" title="Baktım">${i.read ? "↩️" : "✅"}</button>
-        <button class="ib" data-act="fav" title="Yıldızla">${i.fav ? "⭐" : "☆"}</button>
-        <button class="ib" data-act="edit" title="Düzenle">✏️</button>
-        ${safeUrl ? `<button class="ib" data-act="copy" title="Linki kopyala">🔗</button>` : ""}
-        <button class="ib" data-act="del" title="Sil">🗑️</button>
+        <button class="ib" data-act="read" title="${i.read ? "Bakılmadı yap" : "Baktım"}">${ik(i.read ? "geri" : "tamam")}</button>
+        <button class="ib ${i.fav ? "on" : ""}" data-act="fav" title="Yıldızla">${ik("yildiz", i.fav ? "dolu" : "")}</button>
+        <button class="ib" data-act="edit" title="Düzenle">${ik("kalem")}</button>
+        ${safeUrl ? `<button class="ib" data-act="copy" title="Linki kopyala">${ik("baglanti")}</button>` : ""}
+        <button class="ib" data-act="del" title="Sil">${ik("sil")}</button>
       </div>
     </div>
   </div>`;
@@ -1135,7 +1159,7 @@ function openCatPicker(it) {
 function openEdit(it) {
   openSheet(`<h3>Kaydı düzenle</h3>
     <div style="display:flex;flex-direction:column;gap:8px">
-      <div class="row" style="flex-wrap:nowrap"><input class="field" id="eT" value="${esc(it.title)}" placeholder="Başlık" style="flex:1"><button class="btn sm" id="eAI" title="Başlık, özet, etiket ve kategoriyi yapay zekâ yazsın">✨</button></div>
+      <div class="row" style="flex-wrap:nowrap"><input class="field" id="eT" value="${esc(it.title)}" placeholder="Başlık" style="flex:1"><button class="btn sm" id="eAI" title="Başlık, özet, etiket ve kategoriyi yapay zekâ yazsın">${ik("zeka")}</button></div>
       <input class="field" id="eU" value="${esc(it.url)}" placeholder="Link">
       <textarea class="field" id="eN" rows="3" placeholder="Not">${esc(it.note)}</textarea>
       <input class="field" id="eG" value="${esc((it.tags || []).join(", "))}" placeholder="Etiketler (virgülle): pardus, kablosuz, ekran yansıtma">
@@ -1146,7 +1170,7 @@ function openEdit(it) {
   $("#eAI").onclick = async () => {
     const b = $("#eAI"); b.disabled = true; b.innerHTML = '<span class="spin"></span>';
     const r = await suggestTitle({ ...it, url: $("#eU").value.trim() }, { recat: true });
-    b.disabled = false; b.textContent = "✨";
+    b.disabled = false; b.innerHTML = ik("zeka");
     if (r) { $("#eT").value = r.title; it.ozet = r.ozet || it.ozet; it.desc = r.desc || it.desc; it.tur = r.tur || it.tur; it.ai = true; if (r.tags.length) $("#eG").value = r.tags.join(", ");
       if (r.cat) { $("#eC").innerHTML = catOptions(r.cat); $("#eC").value = r.cat; if (r.cat !== it.cat) toast("Önerilen kategori: " + pathName(r.cat) + " · Kaydet'e bas"); } }
     else toast(hasAI() ? "Başlık bulunamadı" : "Sayfa başlığı alınamadı · akıllı kategoriyi açarsan yapay zekâ yazar");
@@ -1162,7 +1186,7 @@ function openEdit(it) {
 /* ---------- Kategori ekle / düzenle ---------- */
 $("#btnCats").onclick = openCatManager;
 function openCatManager() {
-  openSheet(`<h3>🗂️ Kategoriler</h3>
+  openSheet(`<h3>${ik("klasor")} Kategoriler</h3>
     <p style="margin:-6px 0 8px;color:var(--muted);font-size:13px">Düzenlemek için bir kategoriye dokun.</p>
     <div class="tree">${treeOrder().map(({ c, depth }) =>
       `<button class="opt" data-ec="${esc(c.id)}" style="padding-left:${10 + depth * 26}px">${depth ? '<span style="color:var(--muted)">└</span>' : ""}<span style="font-size:20px">${esc(c.emoji)}</span><span style="flex:1">${esc(c.name)}</span><span style="color:var(--muted);font-size:12px">${countIn(c.id)}</span></button>`).join("")}</div>
@@ -1189,7 +1213,7 @@ function openCatEdit(id, parentId = null, onCreated = null, back = null) {
       <label style="font-size:13px;color:var(--muted)">Anahtar kelimeler (otomatik kategori için, virgülle ayır)</label>
       <textarea class="field" id="kK" rows="2" placeholder="pardus, etap, linux">${esc(c.kw || "")}</textarea>
       <div class="row" style="justify-content:space-between;margin-top:4px">
-        ${isNew ? "<span></span>" : `<button class="btn sm" id="kD" style="color:var(--acc)">🗑️ Sil</button>`}
+        ${isNew ? "<span></span>" : `<button class="btn sm" id="kD" style="color:var(--acc)">${ik("sil")} Sil</button>`}
         <div class="row"><button class="btn" id="kX">Vazgeç</button><button class="btn pri" id="kS">Kaydet</button></div>
       </div>
       ${!isNew && (n || subs.length) ? `<p style="font-size:12.5px;color:var(--muted);margin:0">Silersen ${n ? n + " kayıt" : ""}${n && subs.length ? " ve " : ""}${subs.length ? subs.length + " alt kategori" : ""} bir üst seviyeye taşınır.</p>` : ""}
